@@ -1,7 +1,7 @@
 //quiz
 const QUESTIONS = [
   {
-    answers: ["fork", "forks", "silverware", "utensils"],
+    answers: ["fork", "forks"],
     images: [
       "/images/q1/fork1.png",
       "/images/q1/fork2.png",
