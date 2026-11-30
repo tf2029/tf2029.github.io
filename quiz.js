@@ -119,7 +119,7 @@ form.addEventListener("submit", (e) => {
 
   const q = QUESTIONS[questionIndex];
   if (input.value.trim() === "") {
-    setFeedback("Type a guess first.", null);
+    setFeedback("Type a guess first", null);
     return;
   }
 
@@ -128,10 +128,10 @@ form.addEventListener("submit", (e) => {
     el("quiz-score").textContent = score;
     locked = true;
     setInputsEnabled(false);
-    setFeedback("Correct! It's " + q.answers[0] + ".", "correct");
+    setFeedback("Correct, It's " + q.answers[0], "correct");
     setTimeout(goToNextQuestion, 1500);
   } else {
-    setFeedback("Not quite. Try again, or press \"I don't know\" to see a clearer image.", "wrong");
+    setFeedback("Not right, try again or click I don't know", "wrong");
     input.select();
   }
 });
