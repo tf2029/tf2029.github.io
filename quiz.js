@@ -151,11 +151,16 @@ form.addEventListener("submit", (e) => {
   }
 
   if (isCorrect(input.value, q)) {
-    score++;
-    el("quiz-score").textContent = score;
     locked = true;
     setInputsEnabled(false);
-    setFeedback("Correct, It's " + q.answers[0], "correct");
+    if (level < LEVELS - 1) {
+      // Only levels 1-3 earn a point
+      score++;
+      el("quiz-score").textContent = score;
+      setFeedback("Correct, It's " + q.answers[0] + " (+1 point)", "correct");
+    } else {
+      setFeedback("Correct, It's " + q.answers[0] + ", but no point on the last level", "correct");
+    }
     setTimeout(goToNextQuestion, 1500);
   } else {
     setFeedback("Not right, try again or click I don't know", "wrong");
