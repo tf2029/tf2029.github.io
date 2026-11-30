@@ -19,12 +19,12 @@ const QUESTIONS = [
     ]
   },
   {
-    answers: ["bicycle", "bike"],
+    answers: ["soap","bar of soap", "soap bar"],
     images: [
-      "/images/q3/level1.jpg",
-      "/images/q3/level2.jpg",
-      "/images/q3/level3.jpg",
-      "/images/q3/level4.jpg"
+      "/images/q3/soap1.png",
+      "/images/q3/soap2.png",
+      "/images/q3/soap3.png",
+      "/images/q3/soap4.jpg"
     ]
   }
 ];
