@@ -1,12 +1,12 @@
 //quiz
 const QUESTIONS = [
   {
-    answers: ["apple"],
+    answers: ["fork", "forks", "silverware", "utensils"],
     images: [
-      "/images/q1/level1.jpg",
-      "/images/q1/level2.jpg",
-      "/images/q1/level3.jpg",
-      "/images/q1/level4.jpg"
+      "/images/q1/fork1.png",
+      "/images/q1/fork2.png",
+      "/images/q1/fork3.png",
+      "/images/q1/fork4.jpg"
     ]
   },
   {
