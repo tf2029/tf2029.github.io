@@ -10,12 +10,12 @@ const QUESTIONS = [
     ]
   },
   {
-    answers: ["chair", "stool"],
+    answers: ["paperclip", "paperclips"],
     images: [
-      "/images/q2/level1.jpg",
-      "/images/q2/level2.jpg",
-      "/images/q2/level3.jpg",
-      "/images/q2/level4.jpg"
+      "/images/q2/paperclip1.png",
+      "/images/q2/paperclip2.png",
+      "/images/q2/paperclip3.png",
+      "/images/q2/paperclip4.jpg"
     ]
   },
   {
