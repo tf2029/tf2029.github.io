@@ -27,6 +27,15 @@ const QUESTIONS = [
       "/images/q3/soap4.jpg"
     ]
   }
+    {
+    answers: ["brick"],
+    images: [
+      "/images/q3/brick1.png",
+      "/images/q3/brick2.png",
+      "/images/q3/brick3.png",
+      "/images/q3/brick4.jpg"
+    ]
+  },
 ];
 
 const LEVELS = 4;
