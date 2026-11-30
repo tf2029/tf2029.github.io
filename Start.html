@@ -3,3 +3,33 @@ layout: default
 title: Start
 permalink: /Start/
 ---
+<div class="quiz" id="quiz">
+
+	<div id="quiz-game">
+		<ul class="quiz-status">
+			<li>Question <span id="quiz-question-num">1</span> of <span id="quiz-question-total">1</span></li>
+			<li>Level <span id="quiz-level">1</span> of 4</li>
+			<li>Score: <span id="quiz-score">0</span></li>
+		</ul>
+
+		<img id="quiz-image" class="centered-image quiz-image" src="" alt="Mystery object">
+
+		<form id="quiz-form" class="quiz-form" autocomplete="off">
+			<input type="text" id="quiz-answer" class="quiz-input" placeholder="What is this object?">
+			<button type="submit" id="quiz-submit" class="quiz-button">Submit</button>
+			<button type="button" id="quiz-idk" class="quiz-button quiz-button-secondary">I don't know</button>
+		</form>
+
+		<p id="quiz-feedback" class="quiz-feedback"></p>
+		<button type="button" id="quiz-next" class="quiz-button" hidden>Next question</button>
+	</div>
+
+	<div id="quiz-end" hidden>
+		<h1>All done!</h1>
+		<p>You got <span id="quiz-final-score">0</span> out of <span id="quiz-final-total">0</span> correct.</p>
+		<button type="button" id="quiz-restart" class="quiz-button">Play again</button>
+	</div>
+
+</div><!-- /.quiz -->
+
+<script src="/js/quiz.js"></script>
