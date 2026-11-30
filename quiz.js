@@ -26,7 +26,7 @@ const QUESTIONS = [
       "/images/q3/soap3.png",
       "/images/q3/soap4.jpg"
     ]
-  }
+  },
     {
     answers: ["brick"],
     images: [
@@ -35,7 +35,7 @@ const QUESTIONS = [
       "/images/q3/brick3.png",
       "/images/q3/brick4.jpg"
     ]
-  },
+  }
 ];
 
 const LEVELS = 4;
