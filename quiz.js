@@ -27,13 +27,31 @@ const QUESTIONS = [
       "/images/q3/soap4.jpg"
     ]
   },
-    {
+  {
     answers: ["brick"],
     images: [
       "/images/q3/brick1.png",
       "/images/q3/brick2.png",
       "/images/q3/brick3.png",
       "/images/q3/brick4.jpg"
+    ]
+  },
+  {
+    answers: ["toothbrush"],
+    images: [
+      "/images/q3/brush1.png",
+      "/images/q3/brush2.png",
+      "/images/q3/brush3.png",
+      "/images/q3/brush4.png"
+    ]
+  },
+  {
+    answers: ["shower"],
+    images: [
+      "/images/q3/shower1.png",
+      "/images/q3/shower2.png",
+      "/images/q3/shower3.png",
+      "/images/q3/shower4.png"
     ]
   }
 ];
