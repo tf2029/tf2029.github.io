@@ -37,7 +37,7 @@ const QUESTIONS = [
     ]
   },
   {
-    answers: ["toothbrush"],
+    answers: ["toothbrush", "tooth bruh"],
     images: [
       "/images/q3/brush1.png",
       "/images/q3/brush2.png",
@@ -61,6 +61,15 @@ const QUESTIONS = [
       "/images/q3/comb2.png",
       "/images/q3/comb3.png",
       "/images/q3/comb4.png"
+    ]
+  },
+  {
+    answers: ["pinecone", "pine cone"],
+    images: [
+      "/images/q3/cone4.png",
+      "/images/q3/cone3.png",
+      "/images/q3/cone2.png",
+      "/images/q3/cone1.png"
     ]
   }
 ];
