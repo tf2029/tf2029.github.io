@@ -66,10 +66,10 @@ const QUESTIONS = [
   {
     answers: ["pinecone", "pine cone"],
     images: [
-      "/images/q3/cone4.png",
-      "/images/q3/cone3.png",
-      "/images/q3/cone2.png",
-      "/images/q3/cone1.png"
+      "/images/cone4.png",
+      "/images/cone3.png",
+      "/images/cone2.png",
+      "/images/cone1.png"
     ]
   }
 ];
