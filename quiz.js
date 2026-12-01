@@ -37,7 +37,7 @@ const QUESTIONS = [
     ]
   },
   {
-    answers: ["toothbrush", "tooth bruh"],
+    answers: ["toothbrush", "tooth brush"],
     images: [
       "/images/q3/brush1.png",
       "/images/q3/brush2.png",
