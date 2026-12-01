@@ -55,7 +55,7 @@ const QUESTIONS = [
     ]
   },
   {
-    answers: ["comb"],
+    answers: ["comb", "haircomb", "hair comb"],
     images: [
       "/images/q3/comb1.png",
       "/images/q3/comb2.png",
