@@ -53,6 +53,15 @@ const QUESTIONS = [
       "/images/q3/shower3.png",
       "/images/q3/shower4.png"
     ]
+  },
+  {
+    answers: ["comb"],
+    images: [
+      "/images/q3/comb1.png",
+      "/images/q3/comb2.png",
+      "/images/q3/comb3.png",
+      "/images/q3/comb4.png"
+    ]
   }
 ];
 
